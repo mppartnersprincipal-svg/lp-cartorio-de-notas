@@ -17,7 +17,7 @@ export default function HeroSection() {
             </div>
 
             <h1 className="hero-title">
-              5º Tabelionato de Notas<br />
+              5º Tabelionato de Notas de Goiânia<br />
               <span>Tabelionato Candido de Oliveira</span>
             </h1>
 

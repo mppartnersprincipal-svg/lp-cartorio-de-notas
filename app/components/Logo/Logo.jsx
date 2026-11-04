@@ -24,7 +24,7 @@ export default function Logo({ theme = 'dark', href = '#hero', priority = false 
       </span>
       <span className="brand-logo-text">
         <span className="brand-logo-line1">5º Tabelionato</span>
-        <span className="brand-logo-line2">de Notas</span>
+        <span className="brand-logo-line2">de Notas de Goiânia</span>
       </span>
     </a>
   )

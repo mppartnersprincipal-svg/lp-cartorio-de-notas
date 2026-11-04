@@ -310,7 +310,7 @@ section { overflow: hidden; }
   font-family: var(--font-serif);
   font-size: 0.82rem;
   font-weight: 500;
-  letter-spacing: 0.32em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   margin-top: 3px;
 }
@@ -1929,7 +1929,7 @@ section { overflow: hidden; }
   .header-top-inner { height: 72px; }
   .brand-logo-icon { width: 48px; height: 44px; }
   .brand-logo-line1 { font-size: 1.2rem; }
-  .brand-logo-line2 { font-size: 0.72rem; letter-spacing: 0.26em; }
+  .brand-logo-line2 { font-size: 0.72rem; letter-spacing: 0.12em; }
   .nav-links, .nav-cta { display: none; }
   .hamburger { display: flex; }
   .nav-inner { height: 44px; justify-content: flex-end; }
