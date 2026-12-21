@@ -50,7 +50,7 @@ export default function ContactSection() {
               <div className="c-info">
                 <strong>Horário de Funcionamento</strong>
                 <p>
-                  Segunda a Sexta — 8h às 17h<br />
+                  Segunda a Sexta — 9h às 17h<br />
                   <span style={{ fontSize: '0.82rem', color: 'var(--gray-mid)' }}>
                     Sábados, domingos e feriados: fechado
                   </span>

@@ -7,7 +7,7 @@ export const CONTACT = {
   phone2Href: 'tel:+556232231814',
   email: 'tabeliao5oficio@gmail.com',
   address: 'R. 115, 1498 — Setor Sul\nGoiânia — GO, CEP 74085-325',
-  hours: 'Segunda a Sexta — 8h às 17h',
+  hours: 'Segunda a Sexta — 9h às 17h',
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=R.+115,+1498+-+Setor+Sul,+Goiânia+-+GO,+74085-325',
 }
 

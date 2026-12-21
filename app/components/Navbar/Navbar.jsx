@@ -54,7 +54,7 @@ export default function Navbar() {
                 <div className="header-info-item">
                   <FaClock />
                   <div className="header-info-text">
-                    <strong>8:00 – 17:00</strong>
+                    <strong>9:00 – 17:00</strong>
                     <span>Segunda – Sexta</span>
                   </div>
                 </div>

@@ -46,7 +46,7 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <p>© 2025 5º Tabelionato de Notas de Goiânia. Todos os direitos reservados.</p>
-          <p>R. 115, 1498 — Setor Sul, Goiânia — GO | Seg–Sex: 8h–17h</p>
+          <p>R. 115, 1498 — Setor Sul, Goiânia — GO | Seg–Sex: 9h–17h</p>
         </div>
       </div>
     </footer>

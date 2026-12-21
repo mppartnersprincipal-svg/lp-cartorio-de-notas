@@ -19,6 +19,8 @@ Single-page landing page for **5º Tabelionato de Notas de Goiânia** built with
 
 All business content (phone numbers, WhatsApp links, address, services list, differentials) lives in **`app/data/siteData.js`**. This is the single source of truth — update content there, never hardcode it in components.
 
+Exception: the business hours (Seg–Sex 9h–17h, Provimento nº 216) are also hardcoded in `Navbar.jsx`, `ContactSection.jsx` and `Footer.jsx` — change all four together. Project state lives in `MEMORIA.md`.
+
 Sensitive/environment-specific values (WhatsApp number, phones, email) are also mirrored in **`.env.local`** as `NEXT_PUBLIC_*` variables, but `siteData.js` is what components actually import.
 
 ### Component model
