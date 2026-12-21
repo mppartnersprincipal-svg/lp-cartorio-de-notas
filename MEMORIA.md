@@ -22,3 +22,4 @@
 ## Histórico
 - 21/12/2026: horário 8h–17h → 9h–17h (Provimento nº 216)
 - 21/12/2026: seção Contato — "Horário de Funcionamento" → "Horário de Atendimento" + citação do Provimento nº 216
+- 21/12/2026: rodapé — "(Provimento nº 216)" após o horário
