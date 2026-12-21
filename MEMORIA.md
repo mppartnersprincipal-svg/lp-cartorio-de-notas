@@ -1,7 +1,7 @@
 # MEMORIA — LP 5º Tabelionato de Notas de Goiânia
 
 ## Onde parou
-- 21/12/2026: horário de atendimento atualizado para **segunda a sexta, das 9h às 17h** (Provimento nº 216), em todos os lugares do site. Commit `1222fc4` no ar. Depois: título da seção Contato trocado para "Horário de Atendimento" e linha "Conforme o Provimento nº 216" adicionada (local, sem commit).
+- 21/12/2026: horário de atendimento atualizado para **segunda a sexta, das 9h às 17h** (Provimento nº 216), em todos os lugares do site. Commit `1222fc4` no ar. Depois: título da seção Contato trocado para "Horário de Atendimento" e linha "Conforme o Provimento nº 216" adicionada (commit `f136201`, no ar).
 
 ## Falta
 - Conferir o site no ar com o novo horário
