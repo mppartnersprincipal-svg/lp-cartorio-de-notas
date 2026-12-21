@@ -1,7 +1,7 @@
 # MEMORIA — LP 5º Tabelionato de Notas de Goiânia
 
 ## Onde parou
-- 21/12/2026: horário de atendimento atualizado para **segunda a sexta, das 9h às 17h** (Provimento nº 216), em todos os lugares do site. Commit `1222fc4` enviado para a `main` (deploy automático na Vercel).
+- 21/12/2026: horário de atendimento atualizado para **segunda a sexta, das 9h às 17h** (Provimento nº 216), em todos os lugares do site. Commit `1222fc4` no ar. Depois: título da seção Contato trocado para "Horário de Atendimento" e linha "Conforme o Provimento nº 216" adicionada (local, sem commit).
 
 ## Falta
 - Conferir o site no ar com o novo horário
@@ -21,3 +21,4 @@
 
 ## Histórico
 - 21/12/2026: horário 8h–17h → 9h–17h (Provimento nº 216)
+- 21/12/2026: seção Contato — "Horário de Funcionamento" → "Horário de Atendimento" + citação do Provimento nº 216

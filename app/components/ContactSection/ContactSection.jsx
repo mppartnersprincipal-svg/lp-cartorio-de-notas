@@ -48,11 +48,12 @@ export default function ContactSection() {
             <div className="contact-item">
               <div className="c-icon"><FaClock /></div>
               <div className="c-info">
-                <strong>Horário de Funcionamento</strong>
+                <strong>Horário de Atendimento</strong>
                 <p>
                   Segunda a Sexta — 9h às 17h<br />
                   <span style={{ fontSize: '0.82rem', color: 'var(--gray-mid)' }}>
-                    Sábados, domingos e feriados: fechado
+                    Sábados, domingos e feriados: fechado<br />
+                    Conforme o Provimento nº 216
                   </span>
                 </p>
               </div>
